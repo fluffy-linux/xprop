@@ -1810,7 +1810,7 @@ Set_Property (Display *display, Window w, const char *propname, const char *valu
 	Fatal_Error("bad format character: %c", format_char);
     }
 
-    XChangeProperty(display, target_win, atom, type, size, PropModeReplace,
+    XChangeProperty(display, w, atom, type, size, PropModeReplace,
 		    data, nelements);
 }
 
