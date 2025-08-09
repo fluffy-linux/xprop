@@ -32,6 +32,7 @@ from The Open Group.
 #include <X11/Xlib.h>
 #include <X11/Xos.h>
 #include <X11/Xfuncs.h>
+#include <X11/Xfuncproto.h>
 #include <X11/Xutil.h>
 #include <sys/ioctl.h>
 #include <stdlib.h>
@@ -599,7 +600,7 @@ Format_Signed (long wrd)
 
 /*ARGSUSED*/
 static int
-ignore_errors (Display *display, XErrorEvent *ev)
+ignore_errors (_X_UNUSED Display *display, _X_UNUSED XErrorEvent *ev)
 {
     return 0;
 }
