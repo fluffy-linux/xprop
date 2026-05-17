@@ -397,21 +397,27 @@ Where \fIname\fP is either the name of a property or the name of a type,
 If \fIdformat\fP is not present, " = $0+\\n" is assumed.
 .SH EXAMPLES
 To display the name of the root window:
-.B xprop -root WM_NAME\
+.br
+.B xprop -root WM_NAME
 .PP
 To display the window manager hints for the clock:
+.br
 .B xprop -name xclock WM_HINTS
 .PP
 To display the start of the cut buffer:
+.br
 .B xprop -root -len 100 CUT_BUFFER0
 .PP
 To display the point size of the fixed font:
+.br
 .B xprop -font fixed POINT_SIZE
 .PP
 To display all the properties of window # 0x200007:
+.br
 .B xprop -id 0x200007
 .PP
 To set a simple string property:
+.br
 \fBxprop -root -format MY_ATOM_NAME 8s -set MY_ATOM_NAME "my_value"\fP
 .SH ENVIRONMENT
 .TP 8
